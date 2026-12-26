@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diamond guide | Jaime Diamonds</title>
+<meta name="description" content="Diamond shapes, cut quality, the 4Cs, how lab-grown diamonds are made, and how they became mainstream.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+HK:wght@400;700&family=Schibsted+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#shapes">Skip to guide</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Jaime Diamonds</a>
+  <nav aria-label="Main"><a href="index.html">Store directory</a><a href="learn.html" aria-current="page">Diamond guide</a></nav>
+</div></header>
+<main class="wrap page">
+  <div class="head">
+    <h1>Know the stone before you buy it</h1>
+    <p>Compare shapes, see what makes a good cut, and follow lab-grown diamonds from a 1950s laboratory to most US engagement rings.</p>
+    <nav class="jump" aria-label="On this page"><a href="#shapes">Shapes</a><a href="#cut">Cut</a><a href="#fourcs">The 4Cs</a><a href="#made">How they are made</a><a href="#history">Timeline</a><a href="#knowledge">Knowledge base</a></nav>
+  </div>
+
+  <section class="block" id="shapes">
+    <h2>Diamond shapes</h2>
+    <p class="lede">Shape is the outline seen from above. Choose one to see its facet pattern. Ratios are common preferences, and personal taste comes first.</p>
+    <div class="picker" id="picker"></div>
+    <div class="shapes"><div class="stage" id="stage"></div><div class="shape-info" id="shape-info" aria-live="polite"></div></div>
+  </section>
+
+  <section class="block" id="cut">
+    <h2>Cut decides the sparkle</h2>
+    <div class="two">
+      <div class="stack">
+        <p>Shape and cut are different things. Cut describes how well the facets are angled, proportioned and polished. A well-cut stone sends light back to your eye. One that is too shallow or too deep leaks it through the bottom and looks dull.</p>
+        <div class="scroll"><table>
+          <thead><tr><th>Round brilliant</th><th>Typical top-grade range</th></tr></thead>
+          <tbody>
+            <tr><td>Table</td><td>52 to 62% of width</td></tr>
+            <tr><td>Total depth</td><td>57.5 to 63% of width</td></tr>
+            <tr><td>Crown angle</td><td>31.5 to 36.5°</td></tr>
+            <tr><td>Pavilion angle</td><td>40.6 to 41.8°</td></tr>
+          </tbody></table></div>
+        <p class="small muted">Approximate outer limits for GIA Excellent. The angles also have to work together, so a stone inside every range can still miss the grade.</p>
+        <p><strong>Brilliant cuts</strong> use triangular and kite-shaped facets for fine, busy sparkle. <strong>Step cuts</strong> use long parallel facets for broad, calm flashes. <strong>Mixed cuts</strong> combine the two.</p>
+      </div>
+      <figure>
+        <svg class="profile" viewBox="0 0 520 330" role="img" aria-label="Side view of a round brilliant showing table, crown, girdle, pavilion and depth">
+          <path class="stone" d="M176 70H324L390 114V120L260 246L130 120V114Z"/>
+          <path d="M130 114H390M130 120H390" stroke="var(--ink)" fill="none"/>
+          <path d="M176 70L195 114L260 70L325 114L324 70M195 120L260 246L325 120" stroke="var(--ink)" fill="none" stroke-width=".9"/>
+          <path class="dim" d="M176 48H324M176 41V55M324 41V55M130 282H390M130 275V289M390 275V289M438 70V246M431 70H445M431 246H445"/>
+          <text x="250" y="34" text-anchor="middle">Table</text>
+          <text x="260" y="308" text-anchor="middle">Width (100%)</text>
+          <text x="452" y="162">Depth</text>
+          <text x="112" y="92" text-anchor="end">Crown</text>
+          <text x="112" y="121" text-anchor="end">Girdle</text>
+          <text x="112" y="190" text-anchor="end">Pavilion</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="fourcs">
+    <h2>The 4Cs</h2>
+    <div class="cs">
+      <div><h3>Cut</h3><p>The biggest influence on beauty. Put your budget here first.</p></div>
+      <div><h3>Colour</h3><p>Graded D (colourless) to Z (light yellow or brown). G to H usually looks white once set.</p></div>
+      <div><h3>Clarity</h3><p>From FL (flawless) to I3. VS2 is often clean to the naked eye. Many lab-grown stones are VS or better.</p></div>
+      <div><h3>Carat</h3><p>Weight, not size. One carat is 0.2 grams. Depth can hide weight where you cannot see it.</p></div>
+    </div>
+    <div class="sizer">
+      <div class="stack">
+        <h3><label for="carat">How big does a round diamond look?</label></h3>
+        <output id="carat-out" for="carat"></output>
+        <input type="range" id="carat" min="0.25" max="5" step="0.05" value="1">
+        <p id="mm-out"></p>
+        <p class="small muted">Doubling the weight adds only about a quarter to the width.</p>
+      </div>
+      <div id="size-art"></div>
+    </div>
+  </section>
+
+  <section class="block" id="made">
+    <h2>How lab-grown diamonds are made</h2>
+    <p class="lede">Both methods begin with a thin diamond seed. The result is crystallised carbon with the same hardness and optical properties as mined diamond.</p>
+    <div class="scroll"><table class="compare">
+      <thead><tr><th></th><th>CVD</th><th>HPHT</th><th>Mined</th></tr></thead>
+      <tbody>
+        <tr><th>Full name</th><td>Chemical vapour deposition</td><td>High pressure, high temperature</td><td>Natural diamond</td></tr>
+        <tr><th>Process</th><td>Carbon-rich gas is energised into plasma and carbon settles on the seed layer by layer</td><td>Carbon dissolves in molten metal under a press and crystallises on the seed</td><td>Carbon crystallises deep in the Earth's mantle</td></tr>
+        <tr><th>Conditions</th><td>Low pressure, roughly 700 to 1,200°C</td><td>Roughly 5 to 6 GPa and 1,300 to 1,600°C</td><td>High pressure and heat, about 150 km down or more</td></tr>
+        <tr><th>Time</th><td>Weeks</td><td>Days to weeks</td><td>One billion years or more for most stones</td></tr>
+        <tr><th>Common signs</th><td>Layered growth, dark pinpoints, sometimes a brown tint removed by HPHT treatment</td><td>Metallic inclusions, sometimes a blue tint from boron</td><td>Mineral inclusions, nitrogen patterns</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="block" id="history">
+    <h2>How lab-grown diamonds became mainstream</h2>
+    <p class="lede">The science took two decades to reach gem quality and another three to reach shops. Once certification, legal recognition and falling prices lined up, most US engagement rings switched within about six years.</p>
+    <div class="two">
+      <div id="timeline"></div>
+      <figure class="chart-box" id="chart-box">
+        <figcaption class="stack"><h3>US engagement rings with a lab-grown centre stone</h3><span class="small muted">Share of couples surveyed by The Knot, by wedding year</span></figcaption>
+        <svg class="chart" id="chart" viewBox="0 0 545 285" role="group" aria-label="Line chart rising from 12% in 2019 to 61% in 2025"></svg>
+        <div class="tip" id="tip" hidden></div>
+        <p class="small muted">The dashed line spans years without a figure in our sources. US data; we found no comparable survey for Hong Kong. Sources: <a href="https://www.idexonline.com/FullArticle?Id=51079">IDEX</a>, <a href="https://www.theknotww.com/press-releases/the-knot-worldwide-unveils-2026-real-weddings-study">The Knot Worldwide</a>.</p>
+        <details><summary class="small">View as table</summary><table><thead><tr><th>Year</th><th>Lab-grown</th></tr></thead><tbody><tr><td>2019</td><td>12%</td></tr><tr><td>2023</td><td>46%</td></tr><tr><td>2024</td><td>52%</td></tr><tr><td>2025</td><td>61%</td></tr></tbody></table></details>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="knowledge">
+    <h2>Knowledge base</h2>
+    <div class="field" style="max-width:420px"><label for="kb-q">Search questions</label><input type="search" id="kb-q" placeholder="Try certificate, price or resale"></div>
+    <div class="qa" id="kb">
+      <details open><summary>Are lab-grown diamonds real diamonds?</summary><div><p>Physically, yes. They are crystallised carbon with the same hardness, 10 on the Mohs scale, and the same optical behaviour as mined diamond. They differ in origin. Moissanite and cubic zirconia are different materials altogether.</p></div></details>
+      <details><summary>Can a jeweller tell the difference by eye?</summary><div><p>No, not reliably, even with a loupe. Laboratories use spectroscopy and growth-pattern imaging. Some handheld testers only separate diamond from simulants and will read a lab-grown stone as diamond.</p></div></details>
+      <details><summary>How much cheaper are they?</summary><div><p>Much cheaper, and the gap has widened. One 2026 price guide put a loose 1 ct G-H, VS stone at about US$700 to US$1,500 lab-grown and US$4,000 to US$6,000 natural. Prices move quickly, so compare live quotes for the same shape, weight, grade and laboratory.</p></div></details>
+      <details><summary>Do they hold their value?</summary><div><p>Expect little resale value. De Beers said wholesale prices for lab-grown jewellery stones had fallen 90% since Lightbox launched in 2018. Most natural diamonds also resell well below their retail price. Buy either to wear.</p></div></details>
+      <details><summary>Which certificate should I look for?</summary><div><p>IGI is the most common for lab-grown stones and still gives full colour and clarity grades. Since October 2025, GIA has classed new colourless lab-grown submissions as Premium or Standard. Older GIA reports remain valid.</p><p>Check the report number on the laboratory's website and match it to the laser inscription on the girdle.</p></div></details>
+      <details><summary>What do GIA's Premium and Standard mean?</summary><div><p>Premium requires D colour, VVS clarity or higher, and Excellent polish and symmetry, plus Excellent cut for rounds. Standard covers E to J colour and VS clarity with Very Good finish. Stones below Standard receive no classification. <a href="https://www.diamondworld.net/news/gia-to-replace-4cs-with-two-tier-grading-system-for-lab-grown-diamonds-from-october">Read the criteria</a>.</p></div></details>
+      <details><summary>Is CVD better than HPHT?</summary><div><p>Neither is better in general. Judge the finished stone. Ask whether a CVD stone was treated after growth, and look for a brown, grey or milky cast. In HPHT stones, look for a blue tint.</p></div></details>
+      <details><summary>Are lab-grown diamonds more sustainable?</summary><div><p>It depends mostly on the electricity used. They avoid mining, but growing crystals takes a lot of energy. Pandora reports 12.58 kg CO2e for a one-carat stone, and the Natural Diamond Council disputes how it compares that with mined stones. Ask the seller for the grower, energy source and any third-party audit.</p></div></details>
+      <details><summary>What is the difference between moissanite and lab diamond?</summary><div><p>Moissanite is silicon carbide. It scores about 9.25 on the Mohs scale and throws more rainbow-coloured fire. A lab-grown diamond is carbon and looks identical to mined diamond.</p></div></details>
+      <details><summary>How do I care for a diamond?</summary><div><p>Soak it in warm water with mild dish soap, brush gently behind the stone with a soft toothbrush, rinse and dry. Store pieces apart because diamonds scratch other jewellery. Have the prongs checked once a year.</p></div></details>
+      <details><summary>What can a Hong Kong seller call a lab-grown stone?</summary><div><p>Hong Kong is stricter than the US. Under the Trade Descriptions (Definition of Diamond) Regulation, Cap. 362L, "diamond" on its own means natural diamond. A man-made stone needs a qualifier such as "artificial", "man-made" or "synthetic", or a similar expression. The text we read does not name "lab-grown" (培育) specifically, so sellers should confirm their exact wording with Customs or a lawyer.</p><p><a href="https://www.dfhk.org/eng/ndqa_consumer.php">Diamond Federation of Hong Kong</a> · <a href="https://www.customs.gov.hk/en/service-enforcement-information/consumer-protection/trade-desc/index.html">Hong Kong Customs</a></p></div></details>
+      <details><summary>Does a Hong Kong seller need to register?</summary><div><p>Dealers in precious metals and stones must register with Customs before taking part in transactions of HK$120,000 or more, including linked ones. Category A covers non-cash deals. Category B also covers cash. Customs defines precious stones as including diamond "whether natural or otherwise", so lab-grown stones appear to be covered too.</p><p><a href="https://www.customs.gov.hk/en/service-enforcement-information/anti-money-laundering/supervision-of-dealers-in-precious-metals-and-ston/index.html">Customs guidance on the registration regime</a></p></div></details>
+    </div>
+    <p id="kb-none" hidden>No questions match. Try a single word, such as "price".</p>
+  </section>
+</main>
+<footer class="foot"><div class="wrap"><p class="small muted">Written on 26 December 2026. General information only, not legal, valuation or investment advice. Shape ratios, cut ranges and growing conditions are rounded industry norms.</p></div></footer>
+<script src="js/gems.js"></script>
+<script src="js/learn.js"></script>
+</body>
+</html>
