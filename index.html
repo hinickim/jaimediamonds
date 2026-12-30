@@ -3,41 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lab-grown diamond sellers in Hong Kong | Jaime Diamonds</title>
-<meta name="description" content="Shops, online sellers and trade suppliers of lab-grown diamonds in Hong Kong, with addresses, phone numbers and sources.">
+<title>J’Aime Diamonds | Lab-grown blue diamond rings</title>
+<meta name="description" content="Rings set with lab-grown blue diamonds. Choose a shape and a depth of blue, then the ring to hold it.">
+<meta property="og:title" content="J’Aime Diamonds | Lab-grown blue diamond rings">
+<meta property="og:description" content="Rings set with lab-grown blue diamonds. Choose a shape and a depth of blue, then the ring to hold it.">
+<meta property="og:image" content="https://jaimediamonds.com/img/hero-diamond.jpg">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+HK:wght@400;700&family=Schibsted+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Jost:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<a class="skip" href="#list">Skip to listings</a>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html">Jaime Diamonds</a>
-  <nav aria-label="Main"><a href="index.html" aria-current="page">Store directory</a><a href="learn.html">Diamond guide</a></nav>
+  <a class="brand" href="index.html">J’Aime Diamonds</a>
+  <a class="bag-link" href="bag.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 6.5h13l.8 11H2.7zM7 9V5.2a3 3 0 0 1 6 0V9"/></svg><span id="bag-count">Bag</span></a>
+  <nav aria-label="Main"><a href="rings.html">Rings</a><a href="rings.html?kind=wedding">Wedding bands</a><a href="design.html">Design your ring</a><a href="learn.html">Diamond guide</a></nav>
 </div></header>
-<main class="wrap">
-  <div class="intro">
-    <div>
-      <h1>Where to find lab-grown diamonds in Hong Kong</h1>
-      <p>Shops you can walk into, brands that sell online, and the growers and wholesalers that supply the trade. Every listing links to its source.</p>
+<main id="main">
+  <section class="hero">
+    <div class="hero-stone" id="hero-stone">
+      <video id="hero-film" src="img/hero-diamond.mp4" poster="img/hero-diamond.jpg" muted loop playsinline preload="auto" aria-label="A blue diamond turning slowly in white light"></video>
     </div>
-    <div id="hero-gem"></div>
-  </div>
-  <div class="controls">
-    <div class="field"><label for="q">Search</label><input type="search" id="q" placeholder="Name, street or building"></div>
-    <div class="field"><span class="label" id="types-label">Type of seller</span><div class="seg" id="types" role="group" aria-labelledby="types-label"></div></div>
-    <div class="field"><label for="area">District</label><select id="area"></select></div>
-  </div>
-  <p class="count" id="count" aria-live="polite"></p>
-  <div id="list"></div>
-  <noscript>This directory needs JavaScript to show its listings.</noscript>
+    <div class="hero-copy">
+      <h1 lang="fr">J’aime le bleu</h1>
+      <p class="lede">A house in love with one colour. Lab-grown blue diamonds, and the rings that hold them.</p>
+      <div class="btns"><a class="btn" href="rings.html">See the rings</a><a class="btn line" href="design.html">Design your own</a></div>
+    </div>
+  </section>
+
+  <section class="feature">
+    <figure><img src="img/rings/scene-trio.jpg" width="1700" height="1426" alt="Three platinum-coloured rings with large blue stones: a cushion, a radiant and a heart"></figure>
+    <div class="words">
+      <h2>Let the stone do the talking</h2>
+      <p class="lede">Three rings built around one large blue diamond each. The settings stay slim so the colour carries.</p>
+      <ul class="names">
+        <li><a href="ring.html?id=minuit"><span>Minuit</span><span class="muted">Cushion</span></a></li>
+        <li><a href="ring.html?id=reflet"><span>Reflet</span><span class="muted">Radiant</span></a></li>
+        <li><a href="ring.html?id=coeur"><span>Cœur</span><span class="muted">Heart</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head"><h2>Begin with a shape</h2><p class="lede">Each cut handles blue differently. Long shapes gather it, round ones scatter it.</p></div>
+    <div class="shape-rail" id="shape-rail"></div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head split"><h2>Rings for a round stone</h2><a href="rings.html">See all rings</a></div>
+    <div class="cards four" id="picks"></div>
+  </section>
+
+  <section class="section wrap depth">
+    <div class="depth-art" id="depth-art"></div>
+    <div class="stack" style="gap:1.6rem">
+      <h2>How deep is your blue?</h2>
+      <p class="lede">Blue diamonds run from the faintest tint to the colour of the sea at night. Try the four depths we work with.</p>
+      <fieldset class="swatches" id="depth-pick"><legend class="sr">Depth of blue</legend></fieldset>
+      <p id="depth-text" aria-live="polite" style="min-height:3.4em"></p>
+      <div class="btns"><a class="btn" id="depth-link" href="design.html">Design with this blue</a></div>
+    </div>
+  </section>
+
+  <section class="section"><div class="feature flip">
+    <div class="words">
+      <h2>A little blue at the shoulder</h2>
+      <p class="lede">Promesse and Dentelle keep a pair of small blue stones beside the centre. You notice them second, and then every time.</p>
+      <div class="btns"><a class="btn" href="ring.html?id=promesse">See Promesse</a><a class="btn line" href="ring.html?id=dentelle">See Dentelle</a></div>
+    </div>
+    <figure><img src="img/rings/scene-rose.jpg" width="1157" height="1400" alt="The Promesse and Dentelle rings beside a blue rose" loading="lazy" style="object-position:50% 80%"></figure>
+  </div></section>
+
+  <section class="section wrap">
+    <div class="section-head" style="max-width:46rem;margin:0"><h2>Grown, not mined</h2><p class="lede">A lab-grown diamond is crystallised carbon, as hard as one from the ground. The blue usually comes from a trace of boron. Our guide explains how it happens and what to ask before you buy.</p><p><a href="learn.html">Read the diamond guide</a></p></div>
+  </section>
 </main>
+<noscript><p class="wrap">Some parts of this page need JavaScript. The <a href="learn.html">diamond guide</a> can be read without it.</p></noscript>
 <footer class="foot"><div class="wrap">
-  <p class="small muted">Researched on 26 December 2026 from sellers' websites, Hong Kong shopping guides and the HKTDC exhibitor list. Shops move and close, so call before you visit. A listing is not a recommendation. Trade suppliers may not serve the public.</p>
+  <div class="cols">
+    <div class="stack"><p class="mark">J’Aime Diamonds</p><p>Lab-grown blue diamonds, and the rings that hold them.</p></div>
+    <ul><li><a href="rings.html?kind=engagement">Engagement rings</a></li><li><a href="rings.html?kind=wedding">Wedding bands</a></li><li><a href="design.html">Design your ring</a></li><li><a href="bag.html">Your bag</a></li></ul>
+    <ul id="contact-links"><li><a href="learn.html">Diamond guide</a></li><li><a href="learn.html#blue">Why diamonds are blue</a></li><li><a href="stores.html">Hong Kong store directory</a></li></ul>
+  </div>
+  <p class="small note">Every diamond we offer is lab-grown. Pictures of loose stones are computer drawings, and centre stones in ring photographs are coloured to show the setting in blue.</p>
 </div></footer>
-<script src="js/gems.js"></script>
-<script src="js/stores.js"></script>
-<script src="js/directory.js"></script>
+<script src="js/site.js"></script>
+<script src="js/sketches.js"></script>
+<script src="js/products.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

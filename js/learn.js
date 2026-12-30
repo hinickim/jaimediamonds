@@ -1,5 +1,3 @@
-const $ = id => document.getElementById(id);
-
 /* ---------- Shapes ---------- */
 const SHAPES = {
   round: ["Round brilliant", "The benchmark for sparkle. Its 57 or 58 facets were worked out to return as much light as possible, and it is the only shape with a widely used overall cut grade.", "1.00", "Brilliant", "Hides inclusions and colour well", "More rough is lost in cutting, so it often costs more per carat than other shapes."],

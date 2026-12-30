@@ -1,12 +1,9 @@
-const $ = id => document.getElementById(id);
 const AREAS = ["Central", "Causeway Bay", "Tsim Sha Tsui", "Mong Kok", "Hung Hom", "New Territories", "Online"];
 const TYPES = { all: "All", shop: "Shops", online: "Online", trade: "Trade" };
 const RANGE = { lab: "Lab-grown specialist", both: "Natural and lab-grown" };
 const CHECKED = { own: "Details from the seller's site", guide: "Details from a published guide", fair: "HKTDC exhibitor list, Feb 2026" };
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const state = { type: "all" };
 
-$("hero-gem").innerHTML = gemSVG("round", .009);
 $("area").innerHTML = `<option value="">All districts</option>` + AREAS.map(a => `<option>${a}</option>`).join("");
 
 const matches = (s, type) => {
